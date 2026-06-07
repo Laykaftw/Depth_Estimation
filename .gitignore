@@ -1,0 +1,31 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Large generated artifacts
+outputs/
+data/
+checkpoints/
+
+# Model weights
+*.pt
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
