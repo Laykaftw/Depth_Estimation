@@ -1,0 +1,13 @@
+{
+  "sessions": [
+    {
+      "session_id": 1,
+      "timestamp": "20260424_131754",
+      "front_video": "C:\\Users\\MSI\\Desktop\\project\\Depth_Estimation\\data\\V3\\videos\\20260424_131754-TM02HRO-StabilityTests_CAM-Doc-L_rectified.mp4",
+      "radar_FC": "C:\\Users\\MSI\\Desktop\\project\\Depth_Estimation\\data\\V3\\radar_csv\\20260424_131754-TM02HRO-StabilityTests_CAM-Doc-B_FC_objlist.csv",
+      "radar_FL": "C:\\Users\\MSI\\Desktop\\project\\Depth_Estimation\\data\\V3\\radar_csv\\20260424_131754-TM02HRO-StabilityTests_CAM-Doc-B_FL_objlist.csv",
+      "radar_FR": "C:\\Users\\MSI\\Desktop\\project\\Depth_Estimation\\data\\V3\\radar_csv\\20260424_131754-TM02HRO-StabilityTests_CAM-Doc-B_FR_objlist.csv",
+      "ego_csv": "C:\\Users\\MSI\\Desktop\\project\\Depth_Estimation\\data\\V3\\radar_csv\\20260424_131754-TM02HRO-StabilityTests_CAM-Doc-B_EgoValues.csv"
+    }
+  ]
+}

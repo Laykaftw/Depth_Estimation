@@ -17,13 +17,31 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 
-# Large generated artifacts
-outputs/
+# Large data and model weights
 data/
 checkpoints/
-
-# Model weights
 *.pt
+
+# Generated intermediate files and large outputs (keep dashboards)
+outputs/detections/
+outputs/kpi/
+outputs/radar_cleaned/
+outputs/report/
+outputs/V1/
+outputs/v2/csv/
+outputs/v2/frames/
+outputs/v2/videos/
+outputs/v3/detections/
+outputs/v3/kpi/
+outputs/v3/radar_cleaned/
+outputs/v3/video/
+outputs/v3/videos/
+outputs/depth_comparison/detections/
+outputs/depth_comparison/kpi/
+outputs/depth_comparison/radar_cleaned/
+outputs/depth_comparison/videos/
+scripts/report/
+figures/
 
 # Logs and temporary files
 *.log
